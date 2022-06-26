@@ -1,1 +1,2 @@
-Describe how Ceramic Network works in general (network of IPFS nodes)
+The aim of this article is to provide the principles on how Ceramic Network works in general. 
+* 
